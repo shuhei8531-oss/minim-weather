@@ -218,7 +218,7 @@ public class WeatherView extends View {
 
         if (data == null) {
             text(c, status == null ? "" : status, W / 2f, H / 2f, 44, SUB, jpFont, Paint.Align.CENTER);
-            text(c, "MiniM 天気", W / 2f, H / 2f + 90 * s, 36, GOLD, jpFont, Paint.Align.CENTER);
+            text(c, "MiniM Weather", W / 2f, H / 2f + 90 * s, 36, GOLD, jpFont, Paint.Align.CENTER);
             return;
         }
 

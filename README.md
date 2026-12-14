@@ -1,4 +1,4 @@
-# MiniM 天気
+# MiniM Weather
 
 黒とゴールドで統一した、シンプルな Android 向け天気アプリです。自作 Android OS「MiniM OS」の標準アプリとして作りました。
 
