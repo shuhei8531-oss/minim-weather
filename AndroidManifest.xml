@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     package="jp.minim.weather"
-    android:versionCode="4"
-    android:versionName="1.0.1">
+    android:versionCode="5"
+    android:versionName="1.1.0">
 
     <uses-sdk android:minSdkVersion="23" android:targetSdkVersion="35" />
 
@@ -30,5 +30,13 @@
             android:exported="false"
             android:screenOrientation="portrait"
             android:windowSoftInputMode="adjustResize|stateVisible" />
+        <receiver android:name=".WidgetSmall" android:label="@string/widget_small" android:exported="false">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE" /></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_small" />
+        </receiver>
+        <receiver android:name=".WidgetWide" android:label="@string/widget_wide" android:exported="false">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE" /></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_wide" />
+        </receiver>
     </application>
 </manifest>

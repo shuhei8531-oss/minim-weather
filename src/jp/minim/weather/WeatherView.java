@@ -141,7 +141,7 @@ public class WeatherView extends View {
     }
 
     /** 天気アイコン。size はアイコン全体のおおよその半径。 */
-    private void icon(Canvas c, int code, boolean day, float cx, float cy, float size, int bg) {
+    void icon(Canvas c, int code, boolean day, float cx, float cy, float size, int bg) {
         int t = WeatherData.iconType(code);
         float lw = Math.max(2f, size * 0.12f);
         switch (t) {

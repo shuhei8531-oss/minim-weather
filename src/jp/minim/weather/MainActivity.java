@@ -158,6 +158,8 @@ public class MainActivity extends Activity implements WeatherView.Listener {
                 try {
                     final WeatherData d = WeatherData.fetch(lat, lon);
                     d.place = fixedName != null ? fixedName : placeName(lat, lon);
+                    if (fixedName == null) sp().edit().putString("wname", d.place).apply();
+                    try { WeatherWidget.pushAll(getApplicationContext(), d); } catch (Exception ignored) { }
                     ui.post(new Runnable() {
                         @Override public void run() {
                             waiting = false;
